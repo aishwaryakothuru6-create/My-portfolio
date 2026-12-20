@@ -1880,3 +1880,24 @@ textarea.form-input::-webkit-resizer { display: none; }
   .timeline-text { max-width: 700px; }
 
 }
+/* FIX: Make Resume content visible */
+article[data-page="resume"].active .timeline,
+article[data-page="resume"].active .skills {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+article[data-page="resume"].active .timeline * ,
+article[data-page="resume"].active .skills * {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+article[data-page="resume"].active .timeline-item-title,
+article[data-page="resume"].active .timeline-text,
+article[data-page="resume"].active .skills-title {
+  color: #ffffff !important;
+}
